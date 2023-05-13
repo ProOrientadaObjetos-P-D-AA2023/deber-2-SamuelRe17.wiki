@@ -23,3 +23,9 @@ mi_objeto = MiClase()
 mi_objeto.mi_metodo()
  
 5. De esta forma se imprimirá: "Hola, soy un método de la clase".
+
+### BIBLIOGRAFÍA.
+
+1. Matthes, E. (2015). Python Crash Course: A Hands-On, Project-Based Introduction to Programming. http://202.62.95.70:8080/jspui/handle/123456789/13318
+
+2. Phillips, D. (2010). Python 3 Object Oriented Programming. https://www.amazon.com/Python-3-Object-Oriented-Programming/dp/1849511268
