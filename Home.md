@@ -11,7 +11,7 @@ class MiClase:
 
 class MiClase:
     def mi_metodo(self):
-        print("Hola, soy un método de la clase.")
+        print("Hola")
 
 3. Se crea una instancia de la clase: Para utilizar la clase y sus métodos, primero necesitas crear una instancia de la clase. Puedes hacerlo llamando al nombre de la clase y almacenando el resultado en una variable. Por ejemplo:
 
@@ -22,7 +22,7 @@ mi_objeto = MiClase()
 
 mi_objeto.mi_metodo()
  
-5. De esta forma se imprimirá: "Hola, soy un método de la clase".
+5. De esta forma se imprimirá: "Hola", que anteriormente se específico en el método.
 
 ### BIBLIOGRAFÍA.
 
